@@ -1,0 +1,64 @@
+{
+  "s01": {
+    "file": "s01-5b7fa5e55b1e.png",
+    "key": "5b7fa5e55b1e",
+    "stale": false
+  },
+  "s02": {
+    "file": "s02-3c45a7773c38.png",
+    "key": "3c45a7773c38",
+    "stale": false
+  },
+  "s03": {
+    "file": "s03-7287bb2e5585.png",
+    "key": "7287bb2e5585",
+    "stale": false
+  },
+  "s04": {
+    "file": "s04-ff4056d3ec56.png",
+    "key": "ff4056d3ec56",
+    "stale": false
+  },
+  "s05": {
+    "file": "s05-a39f240c6286.png",
+    "key": "a39f240c6286",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "seed": 56,
+    "stale": false
+  },
+  "s06": {
+    "file": "s06-803ee3545227.png",
+    "key": "803ee3545227",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "seed": 67,
+    "stale": false
+  },
+  "s07": {
+    "file": "s07-90d3f5ea34f1.png",
+    "key": "90d3f5ea34f1",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "seed": 78,
+    "stale": false
+  },
+  "s08": {
+    "file": "s08-be2a43800d58.png",
+    "key": "be2a43800d58",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "seed": 89,
+    "stale": false
+  },
+  "s09": {
+    "file": "s09-be09faf625be.png",
+    "key": "be09faf625be",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "seed": 91,
+    "stale": false
+  },
+  "s10": {
+    "file": "s10-46a6a55e7530.png",
+    "key": "46a6a55e7530",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "seed": 101,
+    "stale": false
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "s01": {
+    "file": "s01-9573cf374646-t1.12-p0.45.wav",
+    "raw": "s01-9573cf374646.wav",
+    "key": "9573cf374646",
+    "duration_s": 9.771,
+    "raw_duration_s": 11.88
+  },
+  "s02": {
+    "file": "s02-cfbd6b96519d-t1.12-p0.45.wav",
+    "raw": "s02-cfbd6b96519d.wav",
+    "key": "cfbd6b96519d",
+    "duration_s": 6.57,
+    "raw_duration_s": 7.8
+  },
+  "s03": {
+    "file": "s03-2db2d6a11aa9-t1.12-p0.45.wav",
+    "raw": "s03-2db2d6a11aa9.wav",
+    "key": "2db2d6a11aa9",
+    "duration_s": 8.025,
+    "raw_duration_s": 9.571
+  },
+  "s04": {
+    "file": "s04-2d05f9cd46b6-t1.12-p0.45.wav",
+    "raw": "s04-2d05f9cd46b6.wav",
+    "key": "2d05f9cd46b6",
+    "duration_s": 5.99,
+    "raw_duration_s": 7.011
+  },
+  "s05": {
+    "file": "s05-4d9693228bf1-t1.12-p0.45.wav",
+    "raw": "s05-4d9693228bf1.wav",
+    "key": "4d9693228bf1",
+    "duration_s": 24.96,
+    "raw_duration_s": 28.89
+  },
+  "s06": {
+    "file": "s06-3bce2d4f6e1f-t1.12-p0.45.wav",
+    "raw": "s06-3bce2d4f6e1f.wav",
+    "key": "3bce2d4f6e1f",
+    "duration_s": 6.373,
+    "raw_duration_s": 7.69
+  },
+  "s07": {
+    "file": "s07-621454d8d1e5-t1.12-p0.45.wav",
+    "raw": "s07-621454d8d1e5.wav",
+    "key": "621454d8d1e5",
+    "duration_s": 8.723,
+    "raw_duration_s": 10.14
+  },
+  "s08": {
+    "file": "s08-f70644ce8e54-t1.12-p0.45.wav",
+    "raw": "s08-f70644ce8e54.wav",
+    "key": "f70644ce8e54",
+    "duration_s": 3.773,
+    "raw_duration_s": 5.15
+  },
+  "s09": {
+    "file": "s09-c76053789aa9-t1.12-p0.45.wav",
+    "raw": "s09-c76053789aa9.wav",
+    "key": "c76053789aa9",
+    "duration_s": 11.125,
+    "raw_duration_s": 13.09
+  },
+  "s10": {
+    "file": "s10-e338509dc2ea-t1.12-p0.45.wav",
+    "raw": "s10-e338509dc2ea.wav",
+    "key": "e338509dc2ea",
+    "duration_s": 9.593,
+    "raw_duration_s": 12.43
+  }
+}

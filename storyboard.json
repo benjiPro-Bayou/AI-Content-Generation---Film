@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "title": "When Webs Unite",
+  "logline": "An old Ethiopian farmer on his sickbed calls his five quarrelling sons and, with a bundle of sticks, shows them that alone they break easily but together no one can break them.",
+  "audience": {
+    "who": "TODO(you): e.g. Amharic-speaking families, young adults with brothers and sisters",
+    "where": "TODO(you): e.g. on a phone, vertical, YouTube Shorts / TikTok / Facebook, sound on",
+    "feel": "TODO(you): e.g. the wish to call a brother or sister you have argued with"
+  },
+  "language": {
+    "narration": "am",
+    "narration_name": "Amharic",
+    "subtitles": "en"
+  },
+  "models": {
+    "text": "gemini-3.8-flash",
+    "text_fallbacks": [
+      "gemini-3.7-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash",
+      "gemini-flash-latest",
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-flash-lite-latest"
+    ],
+    "tts": "gemini-3.8-flash-tts",
+    "tts_fallbacks": [
+      "gemini-3.8-flash-lite-tts",
+      "gemini-3.1-flash-tts-preview",
+      "gemini-2.5-flash-preview-tts"
+    ],
+    "image": "@cf/black-forest-labs/flux-2-klein-4b",
+    "image_alt": "@cf/black-forest-labs/flux-1-schnell",
+    "video": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "music": "ACE-Step-1.5"
+  },
+  "style": {
+    "block": "cinematic film still, realistic documentary photography in the style of a National Geographic story about rural Ethiopia, 35mm film look, warm kerosene-lamp and fire light against deep shadows inside, soft highland light outside, gentle film grain, shallow depth of field, true-to-life brown to dark brown Ethiopian skin tones with natural skin texture, realistic hands with five fingers, main subject centred with the key action in the middle of a square frame, no text, no letters, no watermark",
+    "negative": "Arab, Middle Eastern, Indian, light skin, cartoon, anime, illustration, painting, 3d render, plastic skin, waxy face, West African clothing, kente cloth, dashiki, turban, long white robe, savanna grass huts, desert, jungle, palm trees, text, watermark, extra fingers, deformed hands, floating objects, harsh contrast, neon",
+    "golden_ref": null,
+    "setting": "Photographed on location in a rural farming village in the Amhara highlands of Ethiopia, East Africa; Ethiopian people with brown to dark brown skin and tightly coiled black or grey hair"
+  },
+  "characters": [
+    {
+      "id": "father",
+      "name": "Abba Tesfaye (the father)",
+      "real_person": false,
+      "ref_seed": 5101,
+      "description": "Abba Tesfaye, an elderly Ethiopian farmer from the Amhara highlands, in his eighties, thin and frail from illness: dark brown skin with deep wrinkles, an Ethiopian face with high cheekbones, gaunt cheeks, a broad forehead and kind, tired dark eyes, very short tightly coiled afro-textured grey hair and short grey stubble on his chin (no long beard); a thick white handwoven Ethiopian cotton gabi with a thin coloured woven border draped over his shoulders over a plain faded shirt, a small silver Ethiopian Orthodox cross on a black cord. He looks like the old farmers in documentary photographs of rural Ethiopia",
+      "short": "Abba Tesfaye: frail elderly Ethiopian farmer, dark brown wrinkled skin, high cheekbones, gaunt cheeks, very short tightly coiled grey hair, short grey stubble, white handwoven Ethiopian gabi over a plain faded shirt",
+      "ref_framing": "Waist-up, seated upright on a low carved wooden stool, facing the camera at a slight three-quarter angle, the whole face clearly visible and evenly lit, hands resting on his knees, plain soft warm neutral background"
+    },
+    {
+      "id": "sons",
+      "name": "the five sons",
+      "real_person": false,
+      "ref_seed": 6202,
+      "description": "Abba Tesfaye's five grown sons, Ethiopian farmers from the Amhara highlands aged about 25 to 45, all with brown to dark brown skin, Ethiopian faces with high cheekbones, and short tightly coiled afro-textured black hair, looking like young farmers in documentary photographs of rural Ethiopia; each easy to tell apart: (1) the eldest, about 45, a short trimmed black beard, an olive-green army-style jacket; (2) the second, tall and broad, a brown wool jacket over a white shirt; (3) the third, a thin moustache, a grey shirt; (4) the fourth, a white shirt with a white netela scarf with a green-yellow-red tibeb border around his neck; (5) the youngest, about 25, slim and clean-shaven, a faded blue shirt",
+      "short": "the five sons (exactly five men): Ethiopian farmers aged 25 to 45, brown to dark brown skin, high cheekbones, short tightly coiled black hair; (1) eldest, trimmed beard, olive-green jacket; (2) tall, brown wool jacket; (3) thin moustache, grey shirt; (4) white shirt with a tibeb-bordered netela scarf; (5) youngest, slim, faded blue shirt",
+      "ref_framing": "Group portrait of exactly five men standing side by side in one row, shoulder to shoulder, from left to right: the eldest, the second, the third, the fourth, the youngest; full body, facing the camera, all five faces clearly visible, the whole group in the centre of the frame with empty space on both sides, plain soft warm neutral background",
+      "count": 5
+    }
+  ],
+  "voice": {
+    "name": "Charon",
+    "style": "Tell this like a wise Ethiopian elder telling a story to his family: slow, warm and dignified, with quiet emotion; the father's words softer and a little frail, full of love.",
+    "cloned": false,
+    "tempo": 1.12,
+    "max_pause_s": 0.45
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "The village",
+      "reason": "Establishing shot: the place and the one lit doorway lead us to the sickbed before we meet anyone.",
+      "shot_size": "extreme_wide",
+      "duration_s": 6,
+      "characters": [],
+      "image_prompt": "Extreme wide establishing shot at dusk of a small Amhara farming village: round houses with mud-plastered walls and conical grass-thatched roofs topped with a small clay pot, a stone-walled yard with a hedge of tall candelabra euphorbia cactus, two zebu oxen resting, terraced fields of golden teff and eucalyptus groves on the slopes, flat-topped amba mountains and escarpments on the horizon, a small round Orthodox church among dark juniper trees on a far hill; a deep blue evening sky with the last orange light; warm lamp light glowing from the open doorway of the nearest house. No people visible. Eye level, 24mm lens, deep focus",
+      "seed": 12,
+      "motion": {
+        "mode": "wan",
+        "kenburns": "pan_right",
+        "video_prompt": "slow cinematic pan to the right, evening mist drifts over the fields, the lamp light in the doorway flickers, nothing else moves"
+      },
+      "narration": {
+        "en": "In a village in the highlands, an old farmer, Abba Tesfaye, lay sick in his bed.",
+        "spoken": "በደጋው መንደር ውስጥ፣ አባ ተስፋዬ የሚባሉ አንድ አዛውንት ገበሬ ታመው በአልጋቸው ላይ ተኝተው ነበር።",
+        "locked": true
+      }
+    },
+    {
+      "id": "s02",
+      "beat": "The worry",
+      "reason": "Introduces the father and his worry in one image, so the audience asks what troubles him.",
+      "shot_size": "medium",
+      "duration_s": 7,
+      "characters": [
+        "father"
+      ],
+      "image_prompt": "Medium shot at night inside a traditional round Amhara house: thick mud-and-straw plastered walls, a central wooden pole holding up the conical thatched roof, the inside of the thatch blackened by smoke. Abba Tesfaye lies propped up on a simple wooden alga bed strung with woven leather strips, his head on a folded cloth, a white gabi blanket pulled up to his chest, his thin hands resting on top of it; his eyes are open and worried, looking toward the doorway. A small kerosene lamp on a wooden stool beside the bed lights his face with warm orange light; behind him a built-in mud bench along the wall, a tall clay insira water jar, a woven mesob basket and a small wooden Orthodox cross hanging on the pole. Eye level, 50mm lens",
+      "seed": 23,
+      "motion": {
+        "mode": "kenburns",
+        "kenburns": "zoom_in"
+      },
+      "narration": {
+        "en": "He knew his time was near. And one thing troubled him more than his illness.",
+        "spoken": "ጊዜያቸው እንደቀረበ ያውቁ ነበር። ከሕመማቸው በላይ ግን አንድ ነገር ያሳስባቸው ነበር።",
+        "locked": true
+      },
+      "people_count": 1
+    },
+    {
+      "id": "s03",
+      "beat": "The quarrel",
+      "reason": "Answers the question: the worry is the sons' division. Two groups and the oxen between them show what they fight over.",
+      "shot_size": "wide",
+      "duration_s": 8,
+      "characters": [
+        "sons"
+      ],
+      "image_prompt": "Wide shot in late afternoon in the dusty yard of the family compound, enclosed by a low stone wall and a hedge of candelabra euphorbia. Exactly five men, the five sons, stand close together in the centre of the yard and argue; from left to right: the eldest (trimmed beard, olive-green jacket) with his arms crossed; the second (tall, brown wool jacket) pointing at the third; the third (moustache, grey shirt) pointing back with an angry face; the fourth (tibeb scarf) shaking his head; the youngest (blue shirt) turning away. Two zebu oxen with a wooden maresha plough stand behind them; a round thatched house and eucalyptus trees behind, teff fields and flat-topped mountains in the distance. Eye level, 28mm lens, all five faces visible",
+      "seed": 34,
+      "motion": {
+        "mode": "kenburns",
+        "kenburns": "pan_left",
+        "vertical_fit": "blur"
+      },
+      "narration": {
+        "en": "His five sons were strong, but they always quarrelled: over the land, over the oxen, over everything.",
+        "spoken": "አምስቱ ልጆቻቸው ብርቱዎች ነበሩ፤ ግን ሁልጊዜ ይጣሉ ነበር፦ በመሬቱ፣ በበሬዎቹ፣ በሁሉም ነገር።",
+        "locked": true
+      },
+      "people_count": 5
+    },
+    {
+      "id": "s04",
+      "beat": "The call",
+      "reason": "Brings the divided brothers into one frame for the first time, around their father.",
+      "shot_size": "medium",
+      "duration_s": 6,
+      "characters": [
+        "father",
+        "sons"
+      ],
+      "image_prompt": "Medium wide shot at night inside a traditional round Amhara house: thick mud-and-straw plastered walls, a central wooden pole holding up the conical thatched roof, the inside of the thatch blackened by smoke. Six people in total: Abba Tesfaye, propped up under the white gabi on his wooden alga bed, looks at his five sons, who gather close around the bed with serious, quiet faces lit by a warm kerosene lamp; from left to right: the eldest standing at the head of the bed, the second and the third standing behind the bed, the fourth standing at the foot of the bed, and the youngest kneeling on a sheepskin on the earth floor at the bedside. Eye level, 35mm lens, all six faces visible, the group in the centre of the frame",
+      "seed": 45,
+      "motion": {
+        "mode": "kenburns",
+        "kenburns": "zoom_in",
+        "vertical_fit": "blur"
+      },
+      "narration": {
+        "en": "So he called all five of his sons to his bedside.",
+        "spoken": "ስለዚህ አምስቱንም ልጆቻቸውን ወደ አልጋቸው አጠገብ ጠሯቸው።",
+        "locked": true
+      },
+      "people_count": 6
+    },
+    {
+      "id": "s05",
+      "beat": "The bundle",
+      "reason": "Introduces the object the whole lesson depends on; close so the tight cord is clearly seen.",
+      "shot_size": "close_up",
+      "duration_s": 7,
+      "characters": [
+        "father"
+      ],
+      "image_prompt": "Close-up of Abba Tesfaye's frail wrinkled dark brown hands holding out a thick bundle of about ten straight wooden sticks, each as long as a forearm and as thick as a finger, tied tightly together in the middle with a leather cord; a strong younger hand reaches in from the side to take the bundle. The white gabi blanket below, warm lamp light, dark background, 85mm lens, shallow depth of field, focus on the bundle and the cord",
+      "seed": 56,
+      "motion": {
+        "mode": "kenburns",
+        "kenburns": "zoom_in"
+      },
+      "narration": {
+        "en": "He gave them a bundle of sticks, tied tightly together. 'Break it,' he said.",
+        "spoken": "በጥብቅ የታሰረ አንድ እስር እንጨት ሰጧቸው። «ስበሩት» አሉ።",
+        "locked": true
+      }
+    },
+    {
+      "id": "s06",
+      "beat": "No one can",
+      "reason": "Shows strength failing against the bundle, which sets up the surprise.",
+      "shot_size": "medium",
+      "duration_s": 8,
+      "characters": [
+        "sons"
+      ],
+      "image_prompt": "Medium shot inside a traditional round Amhara house: thick mud-and-straw plastered walls, a central wooden pole holding up the conical thatched roof, the inside of the thatch blackened by smoke, lit by a kerosene lamp. Five men in total: in front, the eldest son (trimmed beard, olive-green jacket) holds the tied bundle of sticks with both hands, one hand at each end, and presses it down hard over his raised knee, straining with effort; the bundle bends slightly but does not break. Behind him, his four brothers stand close together in one row and watch, from left to right: the second (brown wool jacket), reaching out to try next; the third (grey shirt); the fourth (tibeb scarf); the youngest (blue shirt). 50mm lens, all five faces visible",
+      "seed": 67,
+      "motion": {
+        "mode": "kenburns",
+        "kenburns": "static",
+        "vertical_fit": "blur"
+      },
+      "narration": {
+        "en": "One by one, each son tried with all his strength. No one could break it.",
+        "spoken": "አንድ በአንድ እያንዳንዱ ልጅ በሙሉ ኃይሉ ሞከረ። ማንም ሊሰብረው አልቻለም።",
+        "locked": true
+      },
+      "people_count": 5
+    },
+    {
+      "id": "s07",
+      "beat": "One stick each",
+      "reason": "The turn: the same sticks, separated. The father's hands do the teaching.",
+      "shot_size": "close_up",
+      "duration_s": 7,
+      "characters": [
+        "father",
+        "sons"
+      ],
+      "image_prompt": "Close-up of two people: Abba Tesfaye, sitting up in bed, holds the untied leather cord in his left hand and with his right hand gives a single wooden stick to his youngest son (slim, faded blue shirt), who kneels at the bedside with his open hand reaching for it; the other loose sticks lie across the white gabi on his lap. Warm lamp light, 85mm lens, focus on the father's face and the single stick",
+      "seed": 78,
+      "motion": {
+        "mode": "kenburns",
+        "kenburns": "zoom_in"
+      },
+      "narration": {
+        "en": "Then he untied the bundle and gave each son a single stick. 'Now break yours.'",
+        "spoken": "ከዚያም እስሩን ፈትተው ለእያንዳንዱ ልጅ አንድ አንድ እንጨት ሰጡ። «አሁን የራሳችሁን ስበሩ።»",
+        "locked": true
+      },
+      "people_count": 2
+    },
+    {
+      "id": "s08",
+      "beat": "Snap",
+      "reason": "The surprise, shown with all five at once so the audience sees it before it is explained.",
+      "shot_size": "medium",
+      "duration_s": 6,
+      "characters": [
+        "sons"
+      ],
+      "image_prompt": "Medium shot inside a traditional round Amhara house: thick mud-and-straw plastered walls, a central wooden pole holding up the conical thatched roof, the inside of the thatch blackened by smoke. Exactly five men, the five brothers, stand side by side close together in one row in the centre of the frame, from left to right: the eldest (trimmed beard, olive-green jacket), the second (brown wool jacket), the third (grey shirt), the fourth (tibeb scarf), the youngest (blue shirt); each holds one single thin wooden stick with both hands and snaps it in half at the same moment, small splinters in the air, their faces surprised and thoughtful. Warm kerosene lamp light, 35mm lens, all five faces visible",
+      "seed": 89,
+      "motion": {
+        "mode": "wan",
+        "kenburns": "static",
+        "video_prompt": "the five men snap their sticks in half, small splinters fly, then they look at the broken pieces, static camera",
+        "vertical_fit": "blur"
+      },
+      "narration": {
+        "en": "Each stick snapped easily.",
+        "spoken": "እያንዳንዱ እንጨት በቀላሉ ተሰበረ።",
+        "locked": true
+      },
+      "people_count": 5
+    },
+    {
+      "id": "s09",
+      "beat": "The lesson",
+      "reason": "The father's words name the lesson; the brothers touching each other already show them taking it in.",
+      "shot_size": "medium_close_up",
+      "duration_s": 10,
+      "characters": [
+        "father",
+        "sons"
+      ],
+      "image_prompt": "Medium shot inside a traditional round Amhara house: thick mud-and-straw plastered walls, a central wooden pole holding up the conical thatched roof, the inside of the thatch blackened by smoke. Six people in total: Abba Tesfaye propped up in bed speaks softly with a calm, loving face, his right hand resting on the tied bundle of sticks lying on the white gabi; all five sons are close around him: the youngest (blue shirt) kneels at the bedside holding his father's left hand, the eldest (trimmed beard, olive-green jacket) rests his hand on the youngest's shoulder, and the second, the third and the fourth stand close behind them, listening. Warm lamp light, 35mm lens, all six faces visible, the group in the centre of the frame",
+      "seed": 91,
+      "motion": {
+        "mode": "kenburns",
+        "kenburns": "zoom_in",
+        "vertical_fit": "blur"
+      },
+      "narration": {
+        "en": "'My sons,' he said, 'alone, you are like one stick. Together, no one can break you.'",
+        "spoken": "«ልጆቼ» አሉ፤ «ብቻችሁን ስትሆኑ እንደ አንድ እንጨት ናችሁ። አንድ ስትሆኑ ግን ማንም ሊሰብራችሁ አይችልም።»",
+        "locked": true
+      },
+      "people_count": 6
+    },
+    {
+      "id": "s10",
+      "beat": "Together",
+      "reason": "Resolution: the quarrel of s03 becomes shared work in the same fields, and the proverb gives the moral a local voice.",
+      "shot_size": "wide",
+      "duration_s": 9,
+      "characters": [
+        "sons"
+      ],
+      "image_prompt": "Wide shot at sunrise in the terraced highland fields below the village. Exactly five men, the five brothers, work together in one group in the centre of the frame: the second (brown wool jacket) and the third (grey shirt) guide a pair of zebu oxen pulling a wooden maresha plough through red-brown earth; the fourth (tibeb scarf) scatters teff seed from a woven basket; the eldest (olive-green jacket) and the youngest (blue shirt) carry one heavy eucalyptus log together on their shoulders. Behind them the round thatched family house beside a euphorbia hedge, with the tied bundle of sticks hanging beside its doorway, and flat-topped amba mountains in morning mist. Golden morning light, eye level, 28mm lens",
+      "seed": 101,
+      "motion": {
+        "mode": "wan",
+        "kenburns": "zoom_out",
+        "video_prompt": "the oxen pull the plough slowly forward, seed falls from the basket, the two brothers walk with the log, morning mist, slow camera",
+        "vertical_fit": "blur"
+      },
+      "narration": {
+        "en": "From that day, the brothers worked as one. As the elders say: when spider webs unite, they can tie up a lion.",
+        "spoken": "ከዚያ ቀን ጀምሮ ወንድማማቾቹ እንደ አንድ ሰው ሠሩ። አበው እንዳሉት፦ ድር ቢያብር አንበሳ ያስር።",
+        "locked": true
+      },
+      "people_count": 5
+    }
+  ],
+  "music": {
+    "caption": "gentle, solemn Ethiopian-inspired instrumental, slow masenqo fiddle, low plucked begena-like lyre drones, a soft kebero drum like a slow heartbeat, sparse and reflective, rising warmly to a hopeful ending, acoustic, instrumental",
+    "bpm": 66,
+    "key": "A minor",
+    "duration_s": 90,
+    "candidates": 3,
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "chosen": null,
+    "chosen_reason": "",
+    "music_db": -6,
+    "duck": {
+      "threshold": 0.02,
+      "ratio": 6,
+      "attack_ms": 300,
+      "release_ms": 1500
+    },
+    "cues": [
+      {
+        "at_shot": "s01",
+        "intent": "enter softly from silence, evening stillness"
+      },
+      {
+        "at_shot": "s03",
+        "intent": "tense, unsettled under the quarrel"
+      },
+      {
+        "at_shot": "s07",
+        "intent": "hold back almost to silence for the lesson"
+      },
+      {
+        "at_shot": "s09",
+        "intent": "warm swell under the father's words"
+      },
+      {
+        "at_shot": "s10",
+        "intent": "hopeful, full and steady, resolve into the end card"
+      }
+    ]
+  },
+  "end_card": {
+    "text": "Made with AI",
+    "credits": [
+      "Images: FLUX (Cloudflare Workers AI)",
+      "Motion: Wan 2.2 / FFmpeg",
+      "Voice: Gemini TTS (synthetic voice)",
+      "Music: ACE-Step 1.5",
+      "A retelling of the fable of the bundle of sticks"
+    ],
+    "duration_s": 3
+  },
+  "output": {
+    "fps": 24,
+    "horizontal": [
+      1280,
+      720
+    ],
+    "vertical": [
+      720,
+      1280
+    ],
+    "target_lufs": -14,
+    "true_peak_db": -1
+  }
+}
